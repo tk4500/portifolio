@@ -12,6 +12,18 @@
         "title": "Work Experience",
         "items": [
           {
+            "title": "Network Programmer",
+            "subtitle": "FAURGS - Fundação de Apoio a UFRGS",
+            "period": "November 2026 - Present",
+            "details": "Porto Alegre, RS"
+          },
+          {
+            "title": "Freelancer",
+            "subtitle": "99Freelas",
+            "period": "March 2026 - Present",
+            "details": "• ERP automation and integration, web extensions and custom AI tools (remote)."
+          },
+          {
             "title": "Administrative Assistant",
             "subtitle": "Sulfrios Indústria, Comércio e Transportes de Alimentos Ltda",
             "period": "January 2026 - February 2026",
@@ -100,6 +112,18 @@
             "subtitle": "Alura",
             "period": "",
             "details": "Completed certification course"
+          },
+          {
+            "title": "Java: creating your first application",
+            "subtitle": "Alura",
+            "period": "",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "Java: working with lists and data collections",
+            "subtitle": "Alura",
+            "period": "",
+            "details": "Completed certification course"
           }
         ]
       }
@@ -117,6 +141,18 @@
         "id": "work",
         "title": "Experiência Profissional",
         "items": [
+          {
+            "title": "Programador de Redes",
+            "subtitle": "FAURGS - Fundação de Apoio a UFRGS",
+            "period": "Novembro de 2026 - Presente",
+            "details": "Porto Alegre, RS"
+          },
+          {
+            "title": "Freelancer",
+            "subtitle": "99Freelas",
+            "period": "Março de 2026 - Presente",
+            "details": "• Automação e integração de ERPs, extensões web e ferramentas sob medida com IA (remoto)."
+          },
           {
             "title": "Assistente administrativo",
             "subtitle": "Sulfrios Indústria, Comércio e Transportes de Alimentos Ltda",
@@ -203,6 +239,18 @@
           },
           {
             "title": "Java: consumindo API, gravando arquivos e lidando com erros",
+            "subtitle": "Alura",
+            "period": "",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: criando a sua primeira aplicação",
+            "subtitle": "Alura",
+            "period": "",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: trabalhando com listas e coleções de dados",
             "subtitle": "Alura",
             "period": "",
             "details": "Curso de certificação concluído"
