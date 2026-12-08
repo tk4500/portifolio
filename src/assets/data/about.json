@@ -13,7 +13,7 @@
         "items": [
           {
             "title": "Network Programmer",
-            "subtitle": "FAURGS - Fundação de Apoio a UFRGS",
+            "subtitle": "PoP-RS/RNP (via FAURGS)",
             "period": "November 2026 - Present",
             "details": "• Work at PoP-RS, the Point of Presence of RNP (Brazil's National Education and Research Network) in Rio Grande do Sul.\n• Build monitoring, automation and systems integration solutions for problems identified with the team.\n• Build tools that support network fault diagnosis.\n• Use Python for scripting and Node.js, Go or other languages as each application requires."
           },
@@ -143,7 +143,7 @@
         "items": [
           {
             "title": "Programador de Redes",
-            "subtitle": "FAURGS - Fundação de Apoio a UFRGS",
+            "subtitle": "PoP-RS/RNP (via FAURGS)",
             "period": "Novembro de 2026 - Presente",
             "details": "• Atuo no PoP-RS, Ponto de Presença da RNP (Rede Nacional de Ensino e Pesquisa) no Rio Grande do Sul.\n• Desenvolvo soluções de monitoramento, automação e integração de sistemas a partir de problemas levantados com a equipe.\n• Desenvolvo ferramentas para apoiar o diagnóstico de falhas na rede.\n• Uso Python em scripts e Node.js, Go ou outras linguagens conforme a necessidade de cada aplicação."
           },

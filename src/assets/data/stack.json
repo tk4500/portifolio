@@ -111,6 +111,12 @@
           "level": 75
         },
         {
+          "id": "go",
+          "name": "Go",
+          "icon": "icons/go.svg",
+          "level": 30
+        },
+        {
           "id": "fastapi",
           "name": "FastAPI",
           "icon": "icons/fastapi-original.svg",
@@ -419,6 +425,12 @@
           "name": "Python",
           "icon": "icons/python-original.svg",
           "level": 75
+        },
+        {
+          "id": "go",
+          "name": "Go",
+          "icon": "icons/go.svg",
+          "level": 30
         },
         {
           "id": "fastapi",
