@@ -2,7 +2,7 @@
   "en": {
     "profile": {
       "name": "Tarcísio Luiz Pereira Bogo",
-      "bio": "FullStack Developer with a degree in Systems Analysis and Development (IFSC) and previous background in Mechatronics. Specialized in building end-to-end applications, I have hands-on experience with technologies such as Java, Spring Boot, Angular, React, FastAPI, and Node.js. Recently, I have focused my energy on freelance projects, delivering solutions ranging from the automation and integration of complex ERPs to the development of web extensions and bespoke AI tools. I am driven by creating clean, modular code aimed at solving real business problems.",
+      "bio": "FullStack Developer with a degree in Systems Analysis and Development (IFSC) and previous background in Mechatronics. Specialized in building end-to-end applications, I have hands-on experience with technologies such as Java, Spring Boot, Angular, React, FastAPI, and Node.js. I complemented my studies with Trier Sistemas' Young Developer Program (220 h) and SENAI/SC's Front-End and Back-End Programming course (20 h). Recently, I have focused my energy on freelance projects, delivering solutions ranging from the automation and integration of complex ERPs to the development of web extensions and bespoke AI tools. I am driven by creating clean, modular code aimed at solving real business problems.",
       "avatar": "pfp.jpeg",
       "resume": "Resume.pdf"
     },
@@ -84,6 +84,42 @@
         "title": "Certifications",
         "items": [
           {
+            "title": "Introduction to Front-End and Back-End Programming",
+            "subtitle": "SENAI/SC - Lab365 Florianópolis",
+            "period": "May 2026",
+            "details": "20 hours · HTML, CSS, JavaScript and Node.js · Grade 9.0/10"
+          },
+          {
+            "title": "Young Developer Program",
+            "subtitle": "Trier Sistemas",
+            "period": "June 2024 - September 2024",
+            "details": "220 hours of in-person training"
+          },
+          {
+            "title": "English Language Course",
+            "subtitle": "TopWay English School",
+            "period": "November 2016 - February 2018",
+            "details": "168 hours"
+          },
+          {
+            "title": "devTEC 2025 - Software Development Event",
+            "subtitle": "Faculdade Senac Tubarão",
+            "period": "May 2025",
+            "details": "24 hours · includes minicourses on Web 3.0 and on professional visibility on social media"
+          },
+          {
+            "title": "LGPD - Brazilian General Data Protection Law",
+            "subtitle": "Grupo Pereira (Fort Atacadista)",
+            "period": "December 2022",
+            "details": "1 hour"
+          },
+          {
+            "title": "Information Security Policies",
+            "subtitle": "Grupo Pereira (Fort Atacadista)",
+            "period": "December 2022",
+            "details": "1 hour"
+          },
+          {
             "title": "C#: creating your first application",
             "subtitle": "Alura",
             "period": "",
@@ -132,7 +168,7 @@
   "pt": {
     "profile": {
       "name": "Tarcísio Luiz Pereira Bogo",
-      "bio": "Desenvolvedor FullStack graduado em Análise e Desenvolvimento de Sistemas (IFSC), com vivência prévia em Mecatrônica. Especializado em construir aplicações end-to-end, tenho experiência prática com tecnologias como Java, Spring Boot, Angular, React, FastAPI e Node.js. Nos últimos tempos, tenho focado minha energia em projetos freelance, entregando soluções que vão desde a automação e integração de ERPs complexos até o desenvolvimento de extensões web e ferramentas sob medida com IA. Sou motivado pela criação de código limpo, modular e voltado para a resolução de problemas reais de negócios.",
+      "bio": "Desenvolvedor FullStack graduado em Análise e Desenvolvimento de Sistemas (IFSC), com vivência prévia em Mecatrônica. Especializado em construir aplicações end-to-end, tenho experiência prática com tecnologias como Java, Spring Boot, Angular, React, FastAPI e Node.js. Complementei a formação com o Programa Jovem Desenvolvedor da Trier Sistemas (220 h) e o curso de Front-End e Back-End do SENAI/SC (20 h). Nos últimos tempos, tenho focado minha energia em projetos freelance, entregando soluções que vão desde a automação e integração de ERPs complexos até o desenvolvimento de extensões web e ferramentas sob medida com IA. Sou motivado pela criação de código limpo, modular e voltado para a resolução de problemas reais de negócios.",
       "avatar": "pfp.jpeg",
       "resume": "Profile.pdf"
     },
@@ -213,6 +249,42 @@
         "id": "certifications",
         "title": "Certificações",
         "items": [
+          {
+            "title": "Introdução à Programação Front-End e Back-End",
+            "subtitle": "SENAI/SC - Lab365 Florianópolis",
+            "period": "Maio de 2026",
+            "details": "20 horas · HTML, CSS, JavaScript e Node.js · Nota 9,0"
+          },
+          {
+            "title": "Programa Jovem Desenvolvedor",
+            "subtitle": "Trier Sistemas",
+            "period": "Junho de 2024 - Setembro de 2024",
+            "details": "220 horas de formação presencial"
+          },
+          {
+            "title": "Língua Inglesa",
+            "subtitle": "TopWay English School",
+            "period": "Novembro de 2016 - Fevereiro de 2018",
+            "details": "168 horas"
+          },
+          {
+            "title": "devTEC 2025 - Evento de Desenvolvimento de Software",
+            "subtitle": "Faculdade Senac Tubarão",
+            "period": "Maio de 2025",
+            "details": "24 horas · inclui minicursos de Web 3.0 e de visibilidade profissional em redes sociais"
+          },
+          {
+            "title": "LGPD - Lei Geral de Proteção de Dados",
+            "subtitle": "Grupo Pereira (Fort Atacadista)",
+            "period": "Dezembro de 2022",
+            "details": "1 hora"
+          },
+          {
+            "title": "Políticas de Segurança da Informação",
+            "subtitle": "Grupo Pereira (Fort Atacadista)",
+            "period": "Dezembro de 2022",
+            "details": "1 hora"
+          },
           {
             "title": "C#: criando sua primeira aplicação",
             "subtitle": "Alura",
