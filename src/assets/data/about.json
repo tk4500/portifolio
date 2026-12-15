@@ -2,7 +2,7 @@
   "en": {
     "profile": {
       "name": "Tarcísio Luiz Pereira Bogo",
-      "bio": "FullStack Developer with a degree in Systems Analysis and Development (IFSC) and previous background in Mechatronics. Specialized in building end-to-end applications, I have hands-on experience with technologies such as Java, Spring Boot, Angular, React, FastAPI, and Node.js. I complemented my studies with Trier Sistemas' Young Developer Program (220 h) and SENAI/SC's Front-End and Back-End Programming course (20 h). Recently, I have focused my energy on freelance projects, delivering solutions ranging from the automation and integration of complex ERPs to the development of web extensions and bespoke AI tools. I am driven by creating clean, modular code aimed at solving real business problems.",
+      "bio": "Full Stack Developer with a degree in Systems Analysis and Development (IFSC) and a background in Mechatronics. I work as a Network Programmer at PoP-RS/RNP, building monitoring, automation and systems integration solutions. I have hands-on experience with Java, Spring Boot, Angular, React, FastAPI, Python, Go and Node.js, and have delivered freelance projects in ERP integration, web extensions and AI tools. I like clean, modular code that solves real business problems.",
       "avatar": "pfp.jpeg",
       "resume": "Resume.pdf"
     },
@@ -21,7 +21,7 @@
             "title": "Freelancer",
             "subtitle": "99Freelas",
             "period": "March 2026 - Present",
-            "details": "• ERP automation and integration, web extensions and custom AI tools (remote)."
+            "details": "• B2B integration with the WinThor ERP: FastAPI and React application that processes PDF orders, using Docker and Oracle Cloud.\n• Lua plugins for the Firecast VTT, including a universal AI integration.\n• Web extensions and custom AI tools."
           },
           {
             "title": "Administrative Assistant",
@@ -90,22 +90,58 @@
             "details": "20 hours · HTML, CSS, JavaScript and Node.js · Grade 9.0/10"
           },
           {
+            "title": "devTEC 2025 - Software Development Event",
+            "subtitle": "Faculdade Senac Tubarão",
+            "period": "May 2025",
+            "details": "24 hours · includes minicourses on Web 3.0 and on professional visibility on social media"
+          },
+          {
             "title": "Young Developer Program",
             "subtitle": "Trier Sistemas",
             "period": "June 2024 - September 2024",
             "details": "220 hours of in-person training"
           },
           {
-            "title": "English Language Course",
-            "subtitle": "TopWay English School",
-            "period": "November 2016 - February 2018",
-            "details": "168 hours"
+            "title": "C#: creating your first application",
+            "subtitle": "Alura",
+            "period": "June 2024",
+            "details": "Completed certification course"
           },
           {
-            "title": "devTEC 2025 - Software Development Event",
-            "subtitle": "Faculdade Senac Tubarão",
-            "period": "May 2025",
-            "details": "24 hours · includes minicourses on Web 3.0 and on professional visibility on social media"
+            "title": "C#: applying Object Orientation",
+            "subtitle": "Alura",
+            "period": "June 2024",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "HTML and CSS: practicing HTML/CSS",
+            "subtitle": "Alura",
+            "period": "April 2024",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "Java: consuming API, writing files and handling errors",
+            "subtitle": "Alura",
+            "period": "April 2024",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "Java: working with lists and data collections",
+            "subtitle": "Alura",
+            "period": "April 2024",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "Java: applying Object Orientation",
+            "subtitle": "Alura",
+            "period": "September 2023",
+            "details": "Completed certification course"
+          },
+          {
+            "title": "Java: creating your first application",
+            "subtitle": "Alura",
+            "period": "September 2023",
+            "details": "Completed certification course"
           },
           {
             "title": "LGPD - Brazilian General Data Protection Law",
@@ -120,46 +156,10 @@
             "details": "1 hour"
           },
           {
-            "title": "C#: creating your first application",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "C#: applying Object Orientation",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "HTML and CSS: practicing HTML/CSS",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "Java: applying Object Orientation",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "Java: consuming API, writing files and handling errors",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "Java: creating your first application",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
-          },
-          {
-            "title": "Java: working with lists and data collections",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Completed certification course"
+            "title": "English Language Course",
+            "subtitle": "TopWay English School",
+            "period": "November 2016 - February 2018",
+            "details": "168 hours"
           }
         ]
       }
@@ -168,7 +168,7 @@
   "pt": {
     "profile": {
       "name": "Tarcísio Luiz Pereira Bogo",
-      "bio": "Desenvolvedor FullStack graduado em Análise e Desenvolvimento de Sistemas (IFSC), com vivência prévia em Mecatrônica. Especializado em construir aplicações end-to-end, tenho experiência prática com tecnologias como Java, Spring Boot, Angular, React, FastAPI e Node.js. Complementei a formação com o Programa Jovem Desenvolvedor da Trier Sistemas (220 h) e o curso de Front-End e Back-End do SENAI/SC (20 h). Nos últimos tempos, tenho focado minha energia em projetos freelance, entregando soluções que vão desde a automação e integração de ERPs complexos até o desenvolvimento de extensões web e ferramentas sob medida com IA. Sou motivado pela criação de código limpo, modular e voltado para a resolução de problemas reais de negócios.",
+      "bio": "Desenvolvedor Full Stack graduado em Análise e Desenvolvimento de Sistemas (IFSC), com base em Mecatrônica. Atuo como Programador de Redes no PoP-RS/RNP, desenvolvendo soluções de monitoramento, automação e integração de sistemas. Tenho experiência prática com Java, Spring Boot, Angular, React, FastAPI, Python, Go e Node.js, e já entreguei projetos freelance de integração de ERPs, extensões web e ferramentas com IA. Gosto de código limpo e modular que resolve problemas reais de negócio.",
       "avatar": "pfp.jpeg",
       "resume": "Profile.pdf"
     },
@@ -187,7 +187,7 @@
             "title": "Freelancer",
             "subtitle": "99Freelas",
             "period": "Março de 2026 - Presente",
-            "details": "• Automação e integração de ERPs, extensões web e ferramentas sob medida com IA (remoto)."
+            "details": "• Integração B2B com o ERP WinThor: aplicação em FastAPI e React que processa pedidos em PDF, com Docker e Oracle Cloud.\n• Plugins em Lua para o VTT Firecast, incluindo integração de IA universal.\n• Extensões web e ferramentas sob medida com IA."
           },
           {
             "title": "Assistente administrativo",
@@ -256,22 +256,58 @@
             "details": "20 horas · HTML, CSS, JavaScript e Node.js · Nota 9,0"
           },
           {
+            "title": "devTEC 2025 - Evento de Desenvolvimento de Software",
+            "subtitle": "Faculdade Senac Tubarão",
+            "period": "Maio de 2025",
+            "details": "24 horas · inclui minicursos de Web 3.0 e de visibilidade profissional em redes sociais"
+          },
+          {
             "title": "Programa Jovem Desenvolvedor",
             "subtitle": "Trier Sistemas",
             "period": "Junho de 2024 - Setembro de 2024",
             "details": "220 horas de formação presencial"
           },
           {
-            "title": "Língua Inglesa",
-            "subtitle": "TopWay English School",
-            "period": "Novembro de 2016 - Fevereiro de 2018",
-            "details": "168 horas"
+            "title": "C#: criando sua primeira aplicação",
+            "subtitle": "Alura",
+            "period": "Junho de 2024",
+            "details": "Curso de certificação concluído"
           },
           {
-            "title": "devTEC 2025 - Evento de Desenvolvimento de Software",
-            "subtitle": "Faculdade Senac Tubarão",
-            "period": "Maio de 2025",
-            "details": "24 horas · inclui minicursos de Web 3.0 e de visibilidade profissional em redes sociais"
+            "title": "C#: aplicando a Orientação a Objetos",
+            "subtitle": "Alura",
+            "period": "Junho de 2024",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "HTML e CSS: praticando HTML/CSS",
+            "subtitle": "Alura",
+            "period": "Abril de 2024",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: consumindo API, gravando arquivos e lidando com erros",
+            "subtitle": "Alura",
+            "period": "Abril de 2024",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: trabalhando com listas e coleções de dados",
+            "subtitle": "Alura",
+            "period": "Abril de 2024",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: aplicando a Orientação a Objetos",
+            "subtitle": "Alura",
+            "period": "Setembro de 2023",
+            "details": "Curso de certificação concluído"
+          },
+          {
+            "title": "Java: criando a sua primeira aplicação",
+            "subtitle": "Alura",
+            "period": "Setembro de 2023",
+            "details": "Curso de certificação concluído"
           },
           {
             "title": "LGPD - Lei Geral de Proteção de Dados",
@@ -286,46 +322,10 @@
             "details": "1 hora"
           },
           {
-            "title": "C#: criando sua primeira aplicação",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "C#: aplicando a Orientação a Objetos",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "HTML e CSS: praticando HTML/CSS",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "Java: aplicando a Orientação a Objetos",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "Java: consumindo API, gravando arquivos e lidando com erros",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "Java: criando a sua primeira aplicação",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
-          },
-          {
-            "title": "Java: trabalhando com listas e coleções de dados",
-            "subtitle": "Alura",
-            "period": "",
-            "details": "Curso de certificação concluído"
+            "title": "Língua Inglesa",
+            "subtitle": "TopWay English School",
+            "period": "Novembro de 2016 - Fevereiro de 2018",
+            "details": "168 horas"
           }
         ]
       }
