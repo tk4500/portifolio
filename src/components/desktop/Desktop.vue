@@ -34,7 +34,7 @@ const currentProfile = computed(() => {
 
 const emailAddress = computed(() => {
   const emailItem = contactDataRaw.en.find(item => item.id === 'email')
-  return emailItem ? emailItem.url.replace('mailto:', '') : 'tarcisioluizpereirabogo@gmail.com'
+  return emailItem ? emailItem.url.replace('mailto:', '') : 'contato@tarcisio.online'
 })
 
 const emailCopied = ref(false)

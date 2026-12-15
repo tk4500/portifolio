@@ -3,7 +3,7 @@
     {
       "id": "email",
       "label": "Email",
-      "url": "mailto:tarcisioluizpereirabogo@gmail.com",
+      "url": "mailto:contato@tarcisio.online",
       "icon": "icons/mail.svg",
       "color": "text-blue-600 border-blue-200 hover:bg-blue-50"
     },
@@ -47,7 +47,7 @@
     {
       "id": "email",
       "label": "Email",
-      "url": "mailto:tarcisioluizpereirabogo@gmail.com",
+      "url": "mailto:contato@tarcisio.online",
       "icon": "icons/mail.svg",
       "color": "text-blue-600 border-blue-200 hover:bg-blue-50"
     },
