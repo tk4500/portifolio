@@ -20,14 +20,14 @@
           {
             "title": "Freelancer",
             "subtitle": "99Freelas",
-            "period": "March 2026 - Present",
+            "period": "June 2025 - Present",
             "details": "• B2B integration with the WinThor ERP: FastAPI and React application that processes PDF orders, using Docker and Oracle Cloud.\n• Lua plugins for the Firecast VTT, including a universal AI integration.\n• Web extensions and custom AI tools."
           },
           {
             "title": "Administrative Assistant",
             "subtitle": "Sulfrios Indústria, Comércio e Transportes de Alimentos Ltda",
             "period": "January 2026 - February 2026",
-            "details": "Içara, SC"
+            "details": "• Order intake.\n• Invoice import."
           },
           {
             "title": "Software Developer (Intern)",
@@ -186,14 +186,14 @@
           {
             "title": "Freelancer",
             "subtitle": "99Freelas",
-            "period": "Março de 2026 - Presente",
+            "period": "Junho de 2025 - Presente",
             "details": "• Integração B2B com o ERP WinThor: aplicação em FastAPI e React que processa pedidos em PDF, com Docker e Oracle Cloud.\n• Plugins em Lua para o VTT Firecast, incluindo integração de IA universal.\n• Extensões web e ferramentas sob medida com IA."
           },
           {
             "title": "Assistente administrativo",
             "subtitle": "Sulfrios Indústria, Comércio e Transportes de Alimentos Ltda",
             "period": "Janeiro de 2026 - Fevereiro de 2026",
-            "details": "Içara, SC"
+            "details": "• Recebimento de pedidos.\n• Importação de notas fiscais."
           },
           {
             "title": "Desenvolvedor de software (Estágio)",
