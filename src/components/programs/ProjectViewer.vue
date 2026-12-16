@@ -2,9 +2,9 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useWindowsStore } from '../../stores/useWindowsStore'
-import projectsDataRaw from '../../assets/data/projects.json'
 import stackDataRaw from '../../assets/data/stack.json'
 import Icon from '../ui/Icon.vue'
+import { findProject, getReviews, reviewSourceUrl } from '../../utils/projects'
 
 const props = defineProps<{
   project: {
@@ -28,11 +28,11 @@ const props = defineProps<{
 const { t, locale } = useI18n()
 const windowsStore = useWindowsStore()
 
-// Reactively lookup the project by ID based on current locale
-const currentProject = computed(() => {
-  const currentLocaleProjects = (projectsDataRaw as any)[locale.value] || (projectsDataRaw as any)['en']
-  return currentLocaleProjects.find((p: any) => p.id === props.project.id) || props.project
-})
+// Reactively lookup the project by ID based on current locale (also inside folders)
+const currentProject = computed(() => findProject(locale.value, props.project.id) || props.project)
+
+const reviews = computed(() => getReviews(props.project.id))
+const reviewSources: Record<string, string> = { '99freelas': '99Freelas' }
 
 const externalUrl = computed(() => {
   return currentProject.value.externalUrl || currentProject.value.external_url || ''
@@ -172,6 +172,35 @@ function getTechName(iconPath: string): string {
           <Icon icon="icons/github.svg" :size="18" /> {{ t('programs.projectViewer.viewSource') }}
         </a>
       </div>
+
+      <!-- Client reviews -->
+      <section v-if="reviews.length > 0" data-testid="project-reviews" :aria-label="t('programs.projectViewer.reviews')">
+        <h2 class="text-lg font-semibold mb-4 border-b border-[var(--window-border)] pb-2 tracking-tight">{{ t('programs.projectViewer.reviews') }}</h2>
+        <ul class="space-y-3">
+          <li
+            v-for="(review, idx) in reviews"
+            :key="idx"
+            class="rounded-xl border border-[var(--window-border)] bg-black/[0.03] dark:bg-white/[0.03] p-4"
+          >
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span class="text-base tracking-wider" style="color: var(--accent);" :aria-label="t('programs.projectViewer.ratingAria', { rating: review.rating.toFixed(1) })">
+                <span aria-hidden="true">{{ '★'.repeat(Math.round(review.rating)) }}{{ '☆'.repeat(5 - Math.round(review.rating)) }}</span>
+              </span>
+              <span class="text-sm font-semibold">{{ review.rating.toFixed(1) }}</span>
+              <span class="text-xs opacity-60">{{ reviewSources[review.source] || review.source }} · {{ review.period[locale] || review.period.pt }}</span>
+            </div>
+            <blockquote v-if="review.comment" class="mt-2 text-sm italic">“{{ review.comment }}”</blockquote>
+            <p v-else class="mt-2 text-xs opacity-60">{{ t('programs.projectViewer.noReviewComment') }}</p>
+            <a
+              v-if="reviewSourceUrl(review.source)"
+              :href="reviewSourceUrl(review.source)"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex items-center gap-1 text-xs font-medium underline underline-offset-2 opacity-80 hover:opacity-100"
+            >{{ t('programs.projectViewer.viewReviewSource', { source: reviewSources[review.source] || review.source }) }}</a>
+          </li>
+        </ul>
+      </section>
 
       <!-- Screenshots section -->
       <div v-if="currentProject.screenshots && currentProject.screenshots.length > 0">

@@ -1,0 +1,30 @@
+{
+  "_note": "Avaliações reais de clientes, por id de projeto. Só entram avaliações verificáveis e autorizadas.",
+  "profiles": {
+    "99freelas": "https://www.99freelas.com.br/user/tarcisio-luiz"
+  },
+  "projects": {
+    "track_implant": [
+      {
+        "source": "99freelas",
+        "rating": 5,
+        "comment": "Ótimo trabalho",
+        "period": {
+          "pt": "out. – nov. 2026",
+          "en": "Oct – Nov 2026"
+        }
+      }
+    ],
+    "telegram_mirror": [
+      {
+        "source": "99freelas",
+        "rating": 5,
+        "comment": null,
+        "period": {
+          "pt": "ago. – set. 2026",
+          "en": "Aug – Sep 2026"
+        }
+      }
+    ]
+  }
+}

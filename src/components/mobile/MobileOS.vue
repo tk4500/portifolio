@@ -3,7 +3,7 @@ import { ref, computed, defineAsyncComponent, watch } from 'vue'
 import { useSystemStore } from '../../stores/useSystemStore'
 import { useWindowsStore } from '../../stores/useWindowsStore'
 import { useI18n } from 'vue-i18n'
-import projectsDataRaw from '../../assets/data/projects.json'
+import { getProjects, isFolder } from '../../utils/projects'
 import appsDataRaw from '../../assets/data/apps.json'
 import Icon from '../ui/Icon.vue'
 
@@ -48,10 +48,8 @@ const homeApps = computed(() => appsDataRaw.map(app => ({
   type: 'app'
 })))
 
-// All apps (shown in app drawer)
-const allApps = computed(() => {
-  const projects = (projectsDataRaw as any)[locale.value] || (projectsDataRaw as any)['en']
-  const projectApps = projects.map((p: any) => ({
+function toProjectApp(p: any) {
+  return {
     id: `project_${p.id}`,
     name: p.name,
     description: p.description,
@@ -63,13 +61,40 @@ const allApps = computed(() => {
     screenshots: p.screenshots,
     stack: p.stack,
     type: (p.url && p.url.trim() !== '') || (p.externalUrl && p.externalUrl.trim() !== '') || (p.external_url && p.external_url.trim() !== '') ? 'live-project' : 'non-live-project'
-  }))
+  }
+}
+
+// All apps (shown in app drawer). Folders keep their children grouped, like a phone folder.
+const allApps = computed<any[]>(() => {
+  const projects = getProjects(locale.value)
+  const projectApps = projects.map((p: any) => isFolder(p)
+    ? { id: `folder_${p.id}`, name: p.name, description: p.description, icon: p.icon, type: 'folder', children: p.children.map(toProjectApp) }
+    : toProjectApp(p))
   
   return [
     ...homeApps.value,
     ...projectApps
   ]
 })
+
+// Flat list including apps inside folders (used by Recents)
+const flatApps = computed(() => allApps.value.flatMap((a: any) => a.type === 'folder' ? a.children : [a]))
+function findApp(id: string) {
+  return flatApps.value.find((a: any) => a.id === id)
+}
+
+// Open phone-style folder overlay
+const openFolder = ref<any | null>(null)
+function showFolder(folder: any) {
+  openFolder.value = folder
+}
+function closeFolder() {
+  openFolder.value = null
+}
+function openFromFolder(app: any) {
+  openFolder.value = null
+  openApp(app)
+}
 
 // Helper functions for project interaction logic
 
@@ -189,6 +214,11 @@ function openApp(app: any) {
     clearTimeout(longPressTimer)
     longPressTimer = null
   }
+
+  if (app.type === 'folder') {
+    showFolder(app)
+    return
+  }
   
   // Task 3-5: Handle tap based on project type
   if (app.type === 'app') {
@@ -244,6 +274,10 @@ function goHome() {
 }
 
 function goBack() {
+  if (openFolder.value) {
+    closeFolder()
+    return
+  }
   if (showAppDrawer.value) {
     showAppDrawer.value = false
     return
@@ -477,7 +511,19 @@ function toggleLocale() {
               @touchmove="handleAppTouchMove"
               @touchcancel="handleAppTouchEnd"
             >
+              <!-- Folder tile: mini grid of the apps inside, like a phone folder -->
               <div
+                v-if="app.type === 'folder'"
+                class="w-14 h-14 rounded-2xl grid grid-cols-2 grid-rows-2 gap-1 p-1.5 transition-all border"
+                :class="isLightWallpaper ? 'bg-white/60 border-black/10 shadow-sm' : 'bg-white/15 border-white/15 shadow-md backdrop-blur-md'"
+                :data-testid="`mobile-folder-${app.id}`"
+              >
+                <span v-for="child in app.children.slice(0, 4)" :key="child.id" class="flex items-center justify-center rounded-md bg-black/10 dark:bg-white/10">
+                  <Icon :icon="child.icon" :size="16" />
+                </span>
+              </div>
+              <div
+                v-else
                 class="w-14 h-14 rounded-2xl flex items-center justify-center transition-all relative border p-1"
                 :class="isLightWallpaper ? 'bg-white/70 hover:bg-white/90 border-black/10 shadow-sm' : 'bg-white/10 dark:bg-white/10 hover:bg-white/20 border-white/15 shadow-md backdrop-blur-md'"
               >
@@ -503,6 +549,43 @@ function toggleLocale() {
       </div>
     </Transition>
     
+    <!-- Phone-style folder overlay -->
+    <Transition name="folder">
+      <div
+        v-if="openFolder"
+        class="folder-overlay fixed inset-0 z-[35] flex flex-col items-center justify-center px-8 bg-black/45 backdrop-blur-xl"
+        role="dialog"
+        aria-modal="true"
+        :aria-label="openFolder.name"
+        data-testid="mobile-folder-overlay"
+        @click.self="closeFolder"
+      >
+        <h2 class="mb-4 text-xl font-semibold text-white text-center drop-shadow" @click="closeFolder">{{ openFolder.name }}</h2>
+        <div class="folder-panel w-full max-w-xs rounded-[28px] p-5 bg-white/20 border border-white/20 shadow-2xl backdrop-blur-2xl">
+          <div class="grid grid-cols-3 gap-x-3 gap-y-5">
+            <button
+              v-for="child in openFolder.children"
+              :key="child.id"
+              type="button"
+              class="flex flex-col items-center gap-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded-xl touch-manipulation"
+              :data-testid="`mobile-folder-item-${child.id}`"
+              @click="openFromFolder(child)"
+            >
+              <span class="w-14 h-14 rounded-2xl flex items-center justify-center bg-white/85 border border-black/5 shadow-md p-1">
+                <Icon :icon="child.icon" :size="34" />
+              </span>
+              <span class="w-full text-center text-[11px] leading-tight font-medium text-white line-clamp-2 drop-shadow-sm">{{ child.name }}</span>
+            </button>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="mt-6 px-4 py-1.5 rounded-full text-xs font-medium text-white/90 bg-white/15 border border-white/20 active:scale-95 transition-transform"
+          @click="closeFolder"
+        >{{ t('mobile.folderClose') }}</button>
+      </div>
+    </Transition>
+
     <!-- Recents Overlay -->
     <Transition name="slide-up">
       <div
@@ -541,18 +624,18 @@ function toggleLocale() {
             <button
               v-for="appId in recentApps"
               :key="appId"
-              @click="openApp(allApps.find(a => a.id === appId))"
+              @click="openApp(findApp(appId))"
               class="w-full rounded-2xl border border-[var(--window-border)] bg-[var(--window-bg)] shadow-md hover:shadow-lg transition-all p-4 flex items-center gap-4 text-left group active:scale-[0.98] cursor-pointer"
             >
               <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 bg-black/5 dark:bg-white/5 border border-[var(--window-border)] p-1.5 shadow-xs">
-                <Icon :icon="allApps.find(a => a.id === appId)?.icon || 'icons/cube.svg'" :size="36" />
+                <Icon :icon="findApp(appId)?.icon || 'icons/cube.svg'" :size="36" />
               </div>
               <div class="flex-1 min-w-0">
                 <h3 class="font-semibold text-sm text-[var(--window-title-text)] truncate">
-                  {{ allApps.find(a => a.id === appId)?.name }}
+                  {{ findApp(appId)?.name }}
                 </h3>
                 <p class="text-xs text-[var(--text-secondary)] opacity-80 truncate mt-0.5">
-                  {{ allApps.find(a => a.id === appId)?.type === 'app' ? t('startMenu.apps') : t('desktop.icons.projects') }}
+                  {{ findApp(appId)?.type === 'app' ? t('startMenu.apps') : t('desktop.icons.projects') }}
                 </p>
               </div>
               <div class="w-8 h-8 rounded-full bg-black/5 dark:bg-white/5 flex items-center justify-center opacity-60 group-hover:opacity-100 group-hover:bg-[var(--accent)] group-hover:text-zinc-950 transition-all text-xs">
@@ -789,7 +872,7 @@ function toggleLocale() {
     <!-- Badge Legend (First-time tooltip) -->
     <Transition name="fade">
       <div
-        v-if="showBadgeLegend && showAppDrawer"
+        v-if="showBadgeLegend && showAppDrawer && !openFolder"
         class="fixed inset-x-4 bottom-24 bg-[var(--accent)] text-white p-4 rounded-lg shadow-xl z-50 backdrop-blur-md"
         @click="dismissBadgeLegend"
       >
@@ -852,6 +935,31 @@ function toggleLocale() {
     </Transition>
   </div>
 </template>
+
+<style scoped>
+.folder-enter-active,
+.folder-leave-active {
+  transition: opacity 0.2s ease;
+}
+.folder-enter-active .folder-panel,
+.folder-leave-active .folder-panel {
+  transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+.folder-enter-from,
+.folder-leave-to {
+  opacity: 0;
+}
+.folder-enter-from .folder-panel,
+.folder-leave-to .folder-panel {
+  transform: scale(0.6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .folder-enter-active .folder-panel,
+  .folder-leave-active .folder-panel {
+    transition: none;
+  }
+}
+</style>
 
 <style scoped>
 /* Touch optimization */

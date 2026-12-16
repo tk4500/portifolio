@@ -5,6 +5,7 @@
   },
   "mobile": {
     "menu": "Menu",
+    "folderClose": "Close folder",
     "apps": "Apps",
     "recent": "Recent",
     "no_recent": "No recent apps",
@@ -122,7 +123,8 @@
     "archive": {
       "up": "Up",
       "items": "0 items | 1 item | {n} items",
-      "empty": "No projects available"
+      "empty": "No projects available",
+      "folder": "Folder"
     },
     "projectViewer": {
       "openLiveSite": "View Live Site",
@@ -132,6 +134,10 @@
       "noScreenshots": "No screenshots yet. Visit the live site to see this project.",
       "techStack": "Tech Stack",
       "livePrefix": "Live:",
+      "reviews": "Client reviews",
+      "ratingAria": "Rated {rating} out of 5",
+      "noReviewComment": "The client left a rating without a comment.",
+      "viewReviewSource": "See it on my {source} profile",
       "iframeLoading": "Loading..."
     },
     "stack": {

@@ -5,6 +5,7 @@
   },
   "mobile": {
     "menu": "Menu",
+    "folderClose": "Fechar pasta",
     "apps": "Aplicativos",
     "recent": "Recentes",
     "no_recent": "Nenhum aplicativo recente",
@@ -122,7 +123,8 @@
     "archive": {
       "up": "Subir",
       "items": "0 itens | 1 item | {n} itens",
-      "empty": "Nenhum projeto disponível"
+      "empty": "Nenhum projeto disponível",
+      "folder": "Pasta"
     },
     "projectViewer": {
       "openLiveSite": "Abrir Site Ao Vivo",
@@ -132,7 +134,11 @@
       "noScreenshots": "Nenhuma captura de tela disponível. Visite o site ou o repositório para ver em ação.",
       "techStack": "Tecnologias Utilizadas",
       "iframeLoading": "Carregando...",
-      "livePrefix": "Ao Vivo:"
+      "livePrefix": "Ao Vivo:",
+      "reviews": "Avaliações de clientes",
+      "ratingAria": "Nota {rating} de 5",
+      "noReviewComment": "O cliente deu a nota sem deixar comentário.",
+      "viewReviewSource": "Ver no perfil do {source}"
     },
     "stack": {
       "description": "Tecnologias, frameworks e ferramentas que utilizo.",

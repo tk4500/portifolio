@@ -152,15 +152,69 @@
     {
       "id": "firecast_plugins",
       "name": "Firecast RPG Plugins",
-      "description": "A collection of custom Lua plugins for the Firecast VTT. Includes a Universal AI integration (freelance project), NPC managers, log extractors, and data interpreters.",
+      "description": "Folder with the Lua plugins I built for the Firecast VTT: AI for NPCs, an NPC manager, an MCP server for AI agents and an Excel-style spreadsheet.",
       "url": "",
-      "github": "https://github.com/tk4500/genericAi",
+      "github": "",
       "icon": "icons/projects/firecast.svg",
       "screenshots": [],
       "stack": [
         "icons/lua-original.svg",
-        "icons/git-original.svg",
+        "icons/nodejs-original.svg",
         "icons/gemini.svg"
+      ],
+      "type": "folder",
+      "children": [
+        {
+          "id": "firecast_generic_ai",
+          "name": "Generic AI",
+          "description": "AI chatbot plugin (Gemini) for RPG tables on Firecast. Reads character sheets and answers in chat as an NPC, with character type, level of detail and model configurable per table.",
+          "url": "",
+          "github": "https://github.com/tk4500/genericAi",
+          "icon": "icons/gemini.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg",
+            "icons/gemini.svg"
+          ]
+        },
+        {
+          "id": "firecast_npc_saver",
+          "name": "NPC Manager",
+          "description": "NPC manager for game masters: create, edit and save NPCs per table and post chat messages as them with a simple command. Custom text colors and styles, plus JSON import/export.",
+          "url": "",
+          "github": "https://github.com/tk4500/npcSaver",
+          "icon": "icons/user.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg"
+          ]
+        },
+        {
+          "id": "firecast_mcp",
+          "name": "Firecast MCP",
+          "description": "MCP server that exposes Firecast plugin methods to AI agents. A Lua plugin inside Firecast talks to a Node.js server through files, with a SQLite cache for fast table and event queries.",
+          "url": "",
+          "github": "https://github.com/tk4500/firecast-mcp",
+          "icon": "icons/nodejs-original.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg",
+            "icons/nodejs-original.svg",
+            "icons/sqlite-original.svg"
+          ]
+        },
+        {
+          "id": "firecast_excel",
+          "name": "Excel / CSV Spreadsheet",
+          "description": "Spreadsheet-style sheet inside Firecast: multiple tabs, formulas in Portuguese and English, .xlsx, XML and CSV import/export, paste straight from Excel, dice rolls in chat and per-cell merge sync between game master and players.",
+          "url": "",
+          "github": "https://github.com/tk4500/firecast-excel",
+          "icon": "icons/projects/firecast-excel.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg"
+          ]
+        }
       ]
     },
     {
@@ -332,15 +386,69 @@
     {
       "id": "firecast_plugins",
       "name": "Plugins para Firecast RPG",
-      "description": "Uma coleção de plugins customizados em Lua para o VTT Firecast. Inclui uma integração de IA Universal (projeto freelance), gerenciadores de NPCs, extratores de logs e interpretadores.",
+      "description": "Pasta com os plugins em Lua que desenvolvi para o VTT Firecast: IA para NPCs, gerenciador de NPCs, servidor MCP para agentes de IA e planilha estilo Excel.",
       "url": "",
-      "github": "https://github.com/tk4500/genericAi",
+      "github": "",
       "icon": "icons/projects/firecast.svg",
       "screenshots": [],
       "stack": [
         "icons/lua-original.svg",
-        "icons/git-original.svg",
+        "icons/nodejs-original.svg",
         "icons/gemini.svg"
+      ],
+      "type": "folder",
+      "children": [
+        {
+          "id": "firecast_generic_ai",
+          "name": "Generic AI",
+          "description": "Plugin de chatbot com IA (Gemini) para mesas de RPG no Firecast. Lê as fichas dos personagens e responde no chat personificando um NPC, com tipo de personagem, nível de detalhe e modelo configuráveis por mesa.",
+          "url": "",
+          "github": "https://github.com/tk4500/genericAi",
+          "icon": "icons/gemini.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg",
+            "icons/gemini.svg"
+          ]
+        },
+        {
+          "id": "firecast_npc_saver",
+          "name": "NPC Manager",
+          "description": "Gerenciador de NPCs para mestres: cria, edita e salva NPCs por mesa e envia mensagens no chat como eles com um comando simples. Personalização de cores e estilos do texto, e importação/exportação em JSON.",
+          "url": "",
+          "github": "https://github.com/tk4500/npcSaver",
+          "icon": "icons/user.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg"
+          ]
+        },
+        {
+          "id": "firecast_mcp",
+          "name": "Firecast MCP",
+          "description": "Servidor MCP que expõe os métodos de plugin do Firecast para agentes de IA. Um plugin Lua dentro do Firecast conversa com um servidor Node.js por arquivos, com cache em SQLite para consultas rápidas de mesas e eventos.",
+          "url": "",
+          "github": "https://github.com/tk4500/firecast-mcp",
+          "icon": "icons/nodejs-original.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg",
+            "icons/nodejs-original.svg",
+            "icons/sqlite-original.svg"
+          ]
+        },
+        {
+          "id": "firecast_excel",
+          "name": "Planilha Excel / CSV",
+          "description": "Ficha em formato de planilha dentro do Firecast: várias abas, fórmulas em português e inglês, importação e exportação de .xlsx, XML e CSV, colar direto do Excel, rolagem de dados no chat e sincronização com merge por célula entre mestre e jogador.",
+          "url": "",
+          "github": "https://github.com/tk4500/firecast-excel",
+          "icon": "icons/projects/firecast-excel.svg",
+          "screenshots": [],
+          "stack": [
+            "icons/lua-original.svg"
+          ]
+        }
       ]
     },
     {
